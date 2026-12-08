@@ -1,25 +1,17 @@
 ---
-title: To be filled in (template)
-sample: true
-order: 100
+title: To be filled in
+sample: false
+order: 19
 tag: Movie
 date:
-poster: /images/movies/to-be-filled-in.jpg
+poster: /images/movies/film-01.webp
+posterSource:
 year: To be filled in
 director: To be filled in
 genre: To be filled in
-runtime: To be filled in
-rating: To be filled in
+country: To be filled in
+source:
 attachment:
 attachmentLabel: Download attachment
 ---
-> **Sample content, to be replaced**
-> 这是一张电影信息占位卡，不代表实际看过或收藏的电影。
-
-## 观影笔记
-
-To be filled in
-
-## 值得记录的细节
-
-To be filled in
+<!-- 此文件只保存电影客观资料。 -->
