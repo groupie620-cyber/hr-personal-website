@@ -110,3 +110,4 @@ body{overflow-x:clip}
  .movie-modal.detail-modal{max-height:calc(100dvh - 24px)}.movie-modal .modal-header{padding:12px 4px}.movie-modal .modal-scroll{padding:0 0 12px}.movie-modal .modal-section-label{font-size:9px}.movie-modal .modal-header h2{font-size:18px}
  .movie-shelf{--poster-width:200px;--poster-height:290px;--poster-step:190px}.movie-stage{height:370px}.movie-camera{top:35px}.movie-caption{padding:0 36px 15px;margin-top:-30px}.movie-caption h3{font-size:18px}.movie-caption p{font-size:11px}.movie-information{padding:16px;margin-top:5px}.movie-information dl{grid-template-columns:1fr;gap:8px}.movie-information dl>div{justify-content:space-between}.movie-modal .modal-footer{padding:12px 4px}.movie-modal .modal-footer>button{min-height:44px}.shelf-arrow-left{left:0}.shelf-arrow-right{right:0}.movie-notes.markdown{font-size:14px}
 }
+.movie-stage{user-select:none}
