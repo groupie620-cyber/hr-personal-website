@@ -25,7 +25,7 @@ React + Vite + CSS 静态网站。参考洞洞板和吊牌风格，包含六个�
 | 招聘工具 | src/content/articles/toolbox/ |
 | 学习笔记 | src/content/articles/notes/ |
 | 候选人指南 | src/content/articles/guide/ |
-| AI 工作实践 | src/content/articles/ai/ |
+| Movie Shelf | src/content/articles/movies/ |
 
 进入目录，选择 Add file → Create new file，使用英文文件名，结尾 .md。一篇文章一个文件，直接放在栏目文件夹里。
 
@@ -44,6 +44,51 @@ React + Vite + CSS 静态网站。参考洞洞板和吊牌风格，包含六个�
 简历下载在 contact.attachment.path 与 label 中设置。额外联系链接和简历入口放在 About Me 详情里。文件未提供时显示灰色 SOON。
 
 如果需要上传个人图片或附件，请在允许上传个人资料的设备上，通过 GitHub 的 Add file → Upload files 处理。
+
+## 03 头像与个人照片集
+
+在 GitHub 网页编辑 src/content/site.json：personal.avatar 是头像路径；personal.photos 是额外照片列表，每项有 src（图片路径）、alt（图片说明）、caption（照片备注）。例如：
+
+```json
+"avatar": "/images/photos/avatar.jpg",
+"photos": [
+  { "src": "/images/photos/photo-01.jpg", "alt": "To be filled in", "caption": "To be filled in" },
+  { "src": "/images/photos/photo-02.jpg", "alt": "To be filled in", "caption": "To be filled in" }
+]
+```
+
+在允许上传个人资料的设备上，将照片通过 GitHub 的 Add file → Upload files 放到 public/images/photos/，再修改对应路径并 Commit changes。点击 03 详情内的头像会展开照片集，点击缩略图查看大图；上一张 / 下一张到两端停止。没有图片时显示占位图。
+
+03 的履历文字在 src/content/articles/about/sample.md。使用 `## 教育背景`、`## 专业经历` 等二级标题，页面会自动将各部分排成参考网站的白色信息卡。真实内容填写后，把 sample 改为 false，并移除正文中的示例说明。
+
+## 05 Movie Shelf：添加电影
+
+一部电影对应 src/content/articles/movies/ 中一个 Markdown 文件。进入这个目录，点击 Add file → Create new file，使用英文文件名（例如 film-01.md），复制 sample.md 后修改。海报集中放在 public/images/movies/；引用路径不写 public。开头元信息示例：
+
+```markdown
+---
+title: To be filled in
+sample: false
+order: 1
+tag: Movie
+date:
+poster: /images/movies/film-01.jpg
+year: To be filled in
+director: To be filled in
+genre: To be filled in
+runtime: To be filled in
+rating: To be filled in
+attachment:
+attachmentLabel: Download attachment
+---
+## 观影笔记
+
+To be filled in
+```
+
+poster 是海报路径，year / director / genre / runtime / rating 分别是年份、导演、类型、片长和个人评分；不准备填写的字段可以留空。正文用于记录自己的观影笔记。order 越小越靠前。每次提交后，电影列表自动更新，无需修改页面代码。
+
+电影以弧面立体卡片展示，点击侧面的海报、前后按钮或左右方向键手动切换；手机可横向滑动海报区。没有自动播放，也不会从最后一部回到第一部。目前只有一张明确标记的示例，旁边的浅色空海报是布局占位；上传更多电影后会自动替换为实际海报。
 
 ## Netlify 自动部署
 
