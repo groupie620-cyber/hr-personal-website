@@ -28,7 +28,7 @@
     ]
   },
   "contact": {
-    "email": "To be filled in",
+    "email": "maybeimkee@outlook.com",
     "links": [
       {
         "label": "LinkedIn",
@@ -76,9 +76,9 @@
     },
     {
       "id": "about",
-      "name": "About Me",
+      "name": "履历",
       "style": "identity",
-      "cardTitle": "ABOUT ME",
+      "cardTitle": "陈德基",
       "cardSubtitle": "个人介绍",
       "position": {
         "x": 0.5909090909090909,
