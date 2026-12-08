@@ -16,7 +16,12 @@
     ],
     "photos": [
       {
-        "src": "",
+        "src": "/images/photos/photo-01.jpg",
+        "alt": "To be filled in",
+        "caption": "To be filled in"
+      },
+      {
+        "src": "/images/photos/photo-02.jpg",
         "alt": "To be filled in",
         "caption": "To be filled in"
       }
