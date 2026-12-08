@@ -1,0 +1,118 @@
+{
+  "site": {
+    "title": "HR-PORTFOLIO",
+    "statement": "PEOPLE / HR\nPRACTICE &\nLEARNING."
+  },
+  "personal": {
+    "name": "To be filled in",
+    "role": "To be filled in",
+    "summary": "To be filled in",
+    "location": "To be filled in",
+    "avatar": "",
+    "skills": [
+      "To be filled in",
+      "To be filled in",
+      "To be filled in"
+    ]
+  },
+  "contact": {
+    "email": "To be filled in",
+    "links": [
+      {
+        "label": "LinkedIn",
+        "url": ""
+      },
+      {
+        "label": "More about me",
+        "url": ""
+      }
+    ],
+    "attachment": {
+      "label": "Download résumé",
+      "path": ""
+    }
+  },
+  "sections": [
+    {
+      "id": "cases",
+      "name": "Recruiting Case Studies",
+      "style": "gold",
+      "cardTitle": "RECRUITING\nCASE STUDIES",
+      "cardSubtitle": "招聘案例与实践",
+      "position": {
+        "x": 0.16913319238900634,
+        "y": 0.11818181818181818
+      },
+      "previewRows": []
+    },
+    {
+      "id": "toolbox",
+      "name": "Recruiting Toolbox",
+      "style": "pouch",
+      "cardTitle": "RECRUITING TOOLBOX",
+      "cardSubtitle": "招聘工具与实用模板",
+      "position": {
+        "x": 0.3308668076109937,
+        "y": 0.11818181818181818
+      },
+      "previewRows": [
+        "需求梳理",
+        "面试记录",
+        "招聘复盘",
+        "实用模板"
+      ]
+    },
+    {
+      "id": "about",
+      "name": "About Me",
+      "style": "identity",
+      "cardTitle": "ABOUT ME",
+      "cardSubtitle": "个人介绍",
+      "position": {
+        "x": 0.5909090909090909,
+        "y": 0.11818181818181818
+      },
+      "previewRows": []
+    },
+    {
+      "id": "notes",
+      "name": "Industry Learning Notes",
+      "style": "round",
+      "cardTitle": "INDUSTRY\nLEARNING NOTES",
+      "cardSubtitle": "行业学习笔记",
+      "position": {
+        "x": 0.16173361522198731,
+        "y": 0.5181818181818182
+      },
+      "previewRows": [
+        "学习",
+        "思考",
+        "复盘"
+      ]
+    },
+    {
+      "id": "ai",
+      "name": "AI Work Practices",
+      "style": "airmail",
+      "cardTitle": "AI WORK PRACTICES",
+      "cardSubtitle": "AI 工作实践",
+      "position": {
+        "x": 0.5137420718816068,
+        "y": 0.5981818181818181
+      },
+      "previewRows": []
+    },
+    {
+      "id": "guide",
+      "name": "Candidate Guide",
+      "style": "note",
+      "cardTitle": "Candidate\nGuide",
+      "cardSubtitle": "候选人指南",
+      "position": {
+        "x": 0.6913319238900634,
+        "y": 0.5981818181818181
+      },
+      "previewRows": []
+    }
+  ]
+}
