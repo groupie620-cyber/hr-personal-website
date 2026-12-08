@@ -3,7 +3,7 @@ title: 个人履历：中南财经政法大学
 sample: true
 order: 1
 tag: Profile & education
-date:2004.05
+date:2004-05-29
 attachment:
 attachmentLabel: Download attachment
 ---
