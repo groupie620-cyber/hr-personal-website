@@ -1,5 +1,5 @@
 ---
-title: 个人履历：To be filled in
+title: 个人履历：中南财经政法大学
 sample: true
 order: 1
 tag: Profile & education
@@ -12,8 +12,8 @@ attachmentLabel: Download attachment
 
 ## 教育背景
 
-- 学校、专业与学习时间：To be filled in
-- 课程与学习记录：To be filled in
+- 教育背景：2023.09-2027.06|中南财经政法大学 劳动关系 
+- 课程与学习记录：国际劳动法、组织与绩效管理
 
 ## 专业经历
 
