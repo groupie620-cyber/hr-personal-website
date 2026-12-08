@@ -59,7 +59,7 @@ function Card({section,index,layouts,boardRef,scale,epoch,onMove,onSave,onOpen})
   }
   function start(e){
     if(!e.isPrimary||e.button!==0||drag.current)return;
-    if(e.pointerType==='touch'&&!e.target.closest('.peg-handle'))return;
+    if(e.pointerType==='touch'&&!e.target.closest('.peg-handle')){if(!frame.current)suppress.current=false;return;}
     stopMotion();suppress.current=false;const g=pegGeometry(cardRef.current,boardRef.current);if(!g)return;
     const now=performance.now();drag.current={id:e.pointerId,x:e.clientX,y:e.clientY,g,delta:{x:0,y:0},moved:false,lastTime:now,samples:[{x:0,y:0,t:now}]};
     e.currentTarget.setPointerCapture(e.pointerId);
