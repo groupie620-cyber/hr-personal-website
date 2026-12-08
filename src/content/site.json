@@ -13,6 +13,13 @@
       "To be filled in",
       "To be filled in",
       "To be filled in"
+    ],
+    "photos": [
+      {
+        "src": "",
+        "alt": "To be filled in",
+        "caption": "To be filled in"
+      }
     ]
   },
   "contact": {
@@ -72,7 +79,8 @@
         "x": 0.5909090909090909,
         "y": 0.11818181818181818
       },
-      "previewRows": []
+      "previewRows": [],
+      "detailLabel": "PROFILE & EDUCATION"
     },
     {
       "id": "notes",
@@ -91,16 +99,17 @@
       ]
     },
     {
-      "id": "ai",
-      "name": "AI Work Practices",
+      "id": "movies",
+      "name": "Movie Shelf",
       "style": "airmail",
-      "cardTitle": "AI WORK PRACTICES",
-      "cardSubtitle": "AI 工作实践",
+      "cardTitle": "MOVIE SHELF",
+      "cardSubtitle": "电影收藏与观影笔记",
       "position": {
         "x": 0.5137420718816068,
         "y": 0.5981818181818181
       },
-      "previewRows": []
+      "previewRows": [],
+      "detailLabel": "MOVIE SHELF"
     },
     {
       "id": "guide",
