@@ -10,10 +10,8 @@ year: 2010
 director: 李沧东
 genre: 剧情
 country: 韩国 / 法国
-cast: 尹静姬 / 李大卫
-runtime: 2h 19m
 source: https://www.themoviedb.org/movie/47909
 attachment:
 attachmentLabel: Download attachment
 ---
-<!-- 本文件只保存电影客观资料，不包含个人星级、个人评价或豆瓣评分。 -->
+<!-- 此文件只保存片名、导演、年份、地区、类型和海报来源。 -->
