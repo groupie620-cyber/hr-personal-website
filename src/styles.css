@@ -106,7 +106,11 @@ body{overflow-x:clip}
 .movie-stage{user-select:none}
 .movie-modal{position:relative}
 .flat-poster{display:block;position:relative;aspect-ratio:2/3;background:#ded6c8;border-radius:7px;overflow:hidden}
-.flat-poster img{display:block;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .12s ease}.flat-poster img.is-ready{opacity:1}
+.flat-poster img{display:block;width:100%;height:100%;object-fit:cover}
+.poster-load-status{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:9px;background:#ded6c8;color:#766c59;font-size:11px;text-align:center;pointer-events:none}
+.poster-loading-dot{width:7px;height:7px;background:#a88b45;border-radius:50%;animation:poster-loading-pulse 1s ease-in-out infinite}
+@keyframes poster-loading-pulse{50%{opacity:.3}}
+.flat-poster-empty small{font-size:10px;font-weight:400}
 .flat-poster-empty{display:flex;align-items:center;justify-content:center;flex-direction:column;gap:12px;height:100%;padding:15px;color:#827762;font-size:12px;text-align:center}
 .movie-detail-entry{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:8px 14px;margin-top:10px;border:1px solid #e6d29366;border-radius:99px;background:#ffffff0a;color:#f1dc9f;font-size:11px}
 .watched-library{padding:20px 10px 15px;border-top:1px solid #ffffff23;margin-top:10px}
