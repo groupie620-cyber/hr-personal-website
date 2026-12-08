@@ -10,10 +10,8 @@ year: 1954
 director: 罗纳德·尼姆
 genre: 喜剧 / 爱情
 country: 英国
-cast: 格利高里·派克 / 罗纳德·斯夸尔
-runtime: 1h 25m
 source: https://www.themoviedb.org/movie/34000
 attachment:
 attachmentLabel: Download attachment
 ---
-<!-- 本文件只保存电影客观资料，不包含个人星级、个人评价或豆瓣评分。 -->
+<!-- 此文件只保存片名、导演、年份、地区、类型和海报来源。 -->
