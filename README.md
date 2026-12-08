@@ -91,13 +91,21 @@ attachmentLabel: Download attachment
 
 修改 title（片名）、year（年份）、director（导演）、country（地区）和 genre（类型，多项用 / 分隔）。order 越小越靠前。提交后列表和详情自动更新，无需修改页面代码。
 
-海报集中使用 /images/movies/ 路径。目前的清晰海报由 Netlify 构建时从 posterSource 下载、压缩为 500 像素宽的 WebP，并发布为本站静态图片，访客无需连接外站图片服务器。source 是单片详情中的电影资料链接。
+海报集中使用 /images/movies/ 路径。目前的清晰海报由云端构建时从 posterSource 下载、压缩为 500 像素宽的 WebP，并发布为本站静态图片，访客无需连接外站图片服务器。source 是单片详情中的电影资料链接。
 
 替换或新增自己的海报时，在允许上传图片的设备上，将文件通过 GitHub 的 Add file → Upload files 放到 public/images/movies/，再填写 poster 路径，posterSource 留空。可使用 JPG、PNG 或 WebP；文件名和路径必须一致。若使用远程 posterSource 自动获取海报，则 poster 需要使用 /images/movies/英文文件名.webp，来源图片至少 500 像素宽。已上传的本地海报优先使用，不会被构建脚本覆盖。
 
-## Netlify 自动部署
+## GitHub Pages 自动发布（当前在线版本）
 
-使用自己的 GitHub 与 Netlify 账号。Netlify 选择 Import an existing project → GitHub → 本仓库，部署分支 main，Base directory 留空。构建命令 npm run check，发布目录 dist，Node.js 22；netlify.toml 已配置。
+在线地址：https://groupie620-cyber.github.io/hr-personal-website/
+
+仓库 Settings → Pages 的 Source 已设为 GitHub Actions。网页编辑后点击 Commit changes，Actions 中的 Publish website to GitHub Pages 会自动检查内容、生成清晰海报、构建并发布。工作流只发布这个网站，不会读取工作电脑文件；多个连续提交会自动取消过时构建。公开仓库使用免费的 GitHub Pages 托管。
+
+日常仍可按上面的 GitHub 网页步骤修改内容。需要一次修改多个文件时，可使用 GitHub 的 github.dev 网页编辑器统一提交，避免重复构建。
+
+## Netlify 自动部署（兼容保留）
+
+Netlify 当前免费部署额度已耗尽，最新版暂由 GitHub Pages 提供。代码仍兼容 Netlify；额度恢复后可按以下设置发布。使用自己的 GitHub 与 Netlify 账号。Netlify 选择 Import an existing project → GitHub → 本仓库，部署分支 main，Base directory 留空。构建命令 npm run check，发布目录 dist，Node.js 22；netlify.toml 已配置。
 
 连接成功后，GitHub 的每次提交会自动触发 Netlify 构建。可在 Deploys 查看日志。内容检查或构建失败时，上一份成功版本继续提供访问。
 
