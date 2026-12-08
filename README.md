@@ -63,7 +63,7 @@ React + Vite + CSS 静态网站。参考洞洞板和吊牌风格，包含六个�
 
 ## 05 Movie Shelf：添加电影
 
-一部电影对应 src/content/articles/movies/ 中一个 Markdown 文件。进入这个目录，点击 Add file → Create new file，使用英文文件名（例如 film-01.md），复制 sample.md 后修改。海报集中放在 public/images/movies/；引用路径不写 public。开头元信息示例：
+一部电影对应 src/content/articles/movies/ 中一个 Markdown 文件。可直接复制 [独立电影模板](docs/movie-template.md)；docs 中的模板不会出现在网站电影架。进入这个目录，点击 Add file → Create new file，使用英文文件名（例如 film-01.md），复制 sample.md 后修改。海报集中放在 public/images/movies/；引用路径不写 public。开头元信息示例：
 
 ```markdown
 ---
