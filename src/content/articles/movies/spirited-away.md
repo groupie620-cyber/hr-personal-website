@@ -10,10 +10,8 @@ year: 2001
 director: 宫崎骏
 genre: 剧情 / 动画 / 奇幻
 country: 日本
-cast: 柊瑠美 / 入野自由
-runtime: 2h 5m
 source: https://www.themoviedb.org/movie/129
 attachment:
 attachmentLabel: Download attachment
 ---
-<!-- 本文件只保存电影客观资料，不包含个人星级、个人评价或豆瓣评分。 -->
+<!-- 此文件只保存片名、导演、年份、地区、类型和海报来源。 -->
