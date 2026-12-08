@@ -19,3 +19,22 @@
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
 
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      .modal-backdrop{z-index:2147483646}
+/* A hanging card may overhang the board; only its peg is constrained. */
+body{overflow-x:clip}
+.workspace-inner,.collections{overflow:visible}
+.collections{border-radius:0 16px 16px 0}
+.profile-panel{border-radius:16px 0 0 16px}
+.peg-handle{display:block;position:relative;z-index:5;width:60px;margin:0 auto;touch-action:none;cursor:grab}
+.peg-handle:before{content:'';position:absolute;inset:0;min-height:44px}
+.section-card.is-coasting{z-index:19;will-change:transform,left,top}
+.section-card.is-dragging .peg-handle{cursor:grabbing}
+.board-help{display:none}
+@media(max-width:1023px){
+ .profile-panel{border-radius:12px 12px 0 0}
+ .collections{border-radius:0 0 12px 12px}
+ .site-header{height:44px}
+ .reset-button{display:flex;min-height:44px;padding:8px 14px;font-size:12px}
+ .board-help{display:block;position:absolute;top:7px;left:0;right:0;text-align:center;font-size:10px;color:#716b61;z-index:2;pointer-events:none}
+ .pegboard{padding-top:44px}
+ .section-card{touch-action:pan-y}
+}
