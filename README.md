@@ -2,7 +2,7 @@
 
 React + Vite + CSS 静态网站。参考洞洞板和吊牌风格，包含六个栏目、可拖动卡片、孔位吸附、可滚动详情弹窗、前后导航、邮箱复制、外链和未来附件入口。
 
-本仓库的代码和占位文章直接在 GitHub 网页创建，不包含工作电脑上的原文件或其他项目资料。个人信息全部为 **To be filled in**；每栏一篇 **Sample content, to be replaced** 示例。
+本仓库的代码和占位文章直接在 GitHub 网页创建，不包含工作电脑上的原文件或其他项目资料。个人信息全部为 **To be filled in**；HR 栏目使用 **Sample content, to be replaced** 示例，Movie Shelf 已录入用户提供的电影清单。
 
 ## 修改个人信息
 
@@ -61,34 +61,39 @@ React + Vite + CSS 静态网站。参考洞洞板和吊牌风格，包含六个�
 
 03 的履历文字在 src/content/articles/about/sample.md。使用 `## 教育背景`、`## 专业经历` 等二级标题，页面会自动将各部分排成参考网站的白色信息卡。真实内容填写后，把 sample 改为 false，并移除正文中的示例说明。
 
-## 05 Movie Shelf：添加电影
+## 05 Movie Shelf：电影片单与详情
 
-一部电影对应 src/content/articles/movies/ 中一个 Markdown 文件。可直接复制 [独立电影模板](docs/movie-template.md)；docs 中的模板不会出现在网站电影架。进入这个目录，点击 Add file → Create new file，使用英文文件名（例如 film-01.md），复制 sample.md 后修改。海报集中放在 public/images/movies/；引用路径不写 public。开头元信息示例：
+05 同时保留立体轮播和全部电影网格。点击轮播中的海报或网格中的任意电影，会在当前弹窗内展开详情；返回后保留原来的轮播位置和滚动位置。前后按钮、左右方向键与手机横向滑动都在两端停止，不自动播放或循环。详情只显示海报、片名、导演、年份、地区与类型，不显示已看标签、主演、片长、评分或个人评价。
+
+当前录入截图中可见的 18 部电影，已排除《你的婚礼》。电影年份按截图记录保留；部分数据库使用公映年份，可能与首映年份不同。
+
+一部电影对应 src/content/articles/movies/ 中一个 Markdown 文件。可直接复制 [独立电影模板](docs/movie-template.md)，docs 中的模板不会出现在片单。进入 movies 目录，点击 Add file → Create new file，使用英文文件名，如 film-01.md。元信息示例：
 
 ```markdown
 ---
 title: To be filled in
 sample: false
-order: 1
+order: 19
 tag: Movie
 date:
-poster: /images/movies/film-01.jpg
+poster: /images/movies/film-01.webp
+posterSource:
 year: To be filled in
 director: To be filled in
-genre: To be filled in
-runtime: To be filled in
-rating: To be filled in
+genre: 剧情 / 动画
+country: To be filled in
+source:
 attachment:
 attachmentLabel: Download attachment
 ---
-## 观影笔记
-
-To be filled in
+<!-- 此文件只保存电影客观资料。 -->
 ```
 
-poster 是海报路径，year / director / genre / runtime / rating 分别是年份、导演、类型、片长和个人评分；不准备填写的字段可以留空。正文用于记录自己的观影笔记。order 越小越靠前。每次提交后，电影列表自动更新，无需修改页面代码。
+修改 title（片名）、year（年份）、director（导演）、country（地区）和 genre（类型，多项用 / 分隔）。order 越小越靠前。提交后列表和详情自动更新，无需修改页面代码。
 
-电影以弧面立体卡片展示，点击侧面的海报、前后按钮或左右方向键手动切换；手机可横向滑动海报区。没有自动播放，也不会从最后一部回到第一部。目前只有一张明确标记的示例，旁边的浅色空海报是布局占位；上传更多电影后会自动替换为实际海报。
+海报集中使用 /images/movies/ 路径。目前的清晰海报由 Netlify 构建时从 posterSource 下载、压缩为 500 像素宽的 WebP，并发布为本站静态图片，访客无需连接外站图片服务器。source 是单片详情中的电影资料链接。
+
+替换或新增自己的海报时，在允许上传图片的设备上，将文件通过 GitHub 的 Add file → Upload files 放到 public/images/movies/，再填写 poster 路径，posterSource 留空。可使用 JPG、PNG 或 WebP；文件名和路径必须一致。若使用远程 posterSource 自动获取海报，则 poster 需要使用 /images/movies/英文文件名.webp，来源图片至少 500 像素宽。已上传的本地海报优先使用，不会被构建脚本覆盖。
 
 ## Netlify 自动部署
 
