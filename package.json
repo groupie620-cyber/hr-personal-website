@@ -8,9 +8,9 @@
   },
   "scripts": {
     "dev": "vite --host 0.0.0.0",
-    "build": "vite build",
+    "build": "node scripts/fetch-movie-posters.mjs && vite build",
     "preview": "vite preview",
-    "check": "node scripts/check-content.mjs && vite build"
+    "check": "node scripts/check-content.mjs && npm run build"
   },
   "dependencies": {
     "react": "19.3.1",
@@ -21,6 +21,7 @@
   },
   "devDependencies": {
     "vite": "7.3.8",
-    "@vitejs/plugin-react": "5.2.0"
+    "@vitejs/plugin-react": "5.2.0",
+    "sharp": "0.34.3"
   }
 }
