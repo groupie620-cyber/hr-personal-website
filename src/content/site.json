@@ -10,9 +10,9 @@
     "location": "To be filled in",
     "avatar": "",
     "skills": [
-      "吃饭",
-      "睡觉",
-      "repeat after all"
+      "EATING",
+      "SLEEPING",
+      "REPEAT AFTER ALL..."
     ],
     "photos": [
       {
@@ -76,7 +76,7 @@
     },
     {
       "id": "about",
-      "name": "履历",
+      "name": "EXPERIENCE",
       "style": "identity",
       "cardTitle": "陈德基",
       "cardSubtitle": "个人介绍",
@@ -98,9 +98,9 @@
         "y": 0.5181818181818182
       },
       "previewRows": [
-        "学习",
-        "思考",
-        "复盘"
+        "LEARNING",
+        "REFLECTION",
+        "REVIEW"
       ]
     },
     {
@@ -108,7 +108,7 @@
       "name": "Movie Shelf",
       "style": "airmail",
       "cardTitle": "MOVIE SHELF",
-      "cardSubtitle": "电影",
+      "cardSubtitle": "Et le cinéma, c’est vingt-quatre fois la vérité par seconde.",
       "position": {
         "x": 0.5137420718816068,
         "y": 0.5981818181818181
