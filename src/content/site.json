@@ -10,9 +10,9 @@
     "location": "To be filled in",
     "avatar": "",
     "skills": [
-      "To be filled in",
-      "To be filled in",
-      "To be filled in"
+      "吃饭",
+      "睡觉",
+      "repeat after all"
     ],
     "photos": [
       {
@@ -108,7 +108,7 @@
       "name": "Movie Shelf",
       "style": "airmail",
       "cardTitle": "MOVIE SHELF",
-      "cardSubtitle": "电影收藏与观影笔记",
+      "cardSubtitle": "电影",
       "position": {
         "x": 0.5137420718816068,
         "y": 0.5981818181818181
