@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="660" viewBox="0 0 500 660" shape-rendering="crispEdges">
+  <path d="M120 640V420h-10v-30h20v-20h30v-20h40v-30h10v-30h90v30h10v20h40v20h30v20h20v30h10v60h10v80h10v50h10v30Z" fill="#080808"/>
+  <path d="M130 630V420h-10v-20h20v-20h30v-20h40v-10h20v20h60v-20h30v10h30v20h30v20h20v50h10v80h10v50h10v30Z" fill="#15305e"/>
+  <path d="M210 340h20v20h60v-20h20v40h10v30h-20v100h-10v70h-10v50h-50v-50h-10v-70h-10V410h-20v-30h10Z" fill="#ffca05"/>
+  <path d="M210 280h90v60h-10v10h-50v-10h-30Z" fill="#dfb960"/>
+  <path d="M170 180v-50h10v-30h20V80h30V60h60v10h30v10h20v30h10v60h-10v90h-10v30h-20v20h-20v10h-50v-10h-20v-20h-20v-30h-10v-60Z" fill="#080808"/>
+  <path d="M190 180v-30h10v-20h30v-10h40v10h30v10h20v20h10v90h-10v30h-20v20h-20v10h-40v-10h-20v-20h-20v-30h-10v-50Z" fill="#ffeeb0"/>
+  <path d="M170 170v-40h10v-30h30V80h70v10h40v20h20v60h-20v-20h-20v-10h-30v-10h-40v10h-20v20h-10v30h-20Z" fill="#080808"/>
+  <path d="M180 120V100h30V90h60v10h-50v10h-20v10Zm110-20h20v10h20v20h-10v-10h-20v-10h-10Z" fill="#383a3e"/>
+  <path d="M180 360h20v40h-20v40h20v20h10v40h10v60h10v70h-10v-60h-10v-50h-10v-40h-20v-20h-10v-60Zm150 0h20v40h20v40h-20v20h-10v40h-10v60h-20v70h-10v-70h10v-60h10v-40h20v-20h10v-40h-20Z" fill="#2c4b76"/>
+  <path d="M350 490h30v10h-30Z" fill="#ffca05"/>
+</svg>

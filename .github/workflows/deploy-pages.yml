@@ -5,8 +5,6 @@ on:
   workflow_dispatch:
 permissions:
   contents: read
-  pages: write
-  id-token: write
 concurrency:
   group: pages
   cancel-in-progress: true
@@ -14,24 +12,49 @@ jobs:
   build:
     runs-on: ubuntu-latest
     timeout-minutes: 10
+    permissions:
+      contents: write
+      pages: read
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 11.25.0
       - uses: actions/configure-pages@v5
       - name: Install dependencies
-        run: npm install
-      - name: Check content, prepare posters and build
-        run: npm run check
+        run: pnpm install --frozen-lockfile
+      - name: Restore existing posters only in GitHub cloud
+        run: pnpm run prepare:media
+      - name: Generate PNG images from editable SVG sources
+        run: pnpm run export:icons
+      - name: Check content and build local assets
+        run: pnpm run check
         env:
           VITE_BASE_PATH: /hr-personal-website/
+      - name: Save only generated website images in the cloud
+        run: |
+          git add -- public/images/movies public/assets/icons/png public/images/social-preview.png public/images/guide-field-map.png
+          if git diff --cached --quiet; then
+            echo "Website images already saved."
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "Save cloud generated website images"
+            git push origin HEAD:main
+          fi
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
   deploy:
     needs: build
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}

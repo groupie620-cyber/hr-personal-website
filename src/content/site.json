@@ -1,132 +1,133 @@
 {
+  "_notes": {
+    "说明": "只修改引号里的内容。详细操作见 docs/修改指南.md；每个字段的显示位置见 docs/字段位置对照.md。",
+    "site.title": "01 首页顶部和底部的系统名称，以及浏览器标签页标题。",
+    "site.statement": "02 首页人像窗口左下角的大字。\\n 表示换行。",
+    "personal.name": "03 首页左下角 ABOUT.EXE 和 ABOUT 弹窗标题。",
+    "personal.summary": "04 ABOUT 弹窗正文和首页个人介绍窗口。",
+    "personal.avatar": "05 首页人像擦除窗口和 ABOUT 的可点击头像；填 /images/photos/avatar.png。",
+    "personal.pixelAvatar": "06 首页擦除前的像素头像；应与头像尺寸和位置一致，可留空自动像素化。",
+    "personal.photos": "07 点击 ABOUT 的头像后打开的个人相册。每项包含 src、alt、caption。",
+    "contact": "08 CONTACT 弹窗；email 留空时显示待填写，不提供无效复制按钮。",
+    "sections": "09 首页栏目名称和弹窗标题；id 不建议修改，名称与 intro 可以修改。",
+    "footprints": "10 足迹地图范围与地点。建议在 articles/footprints 新增地点文件，地图会自动收录。",
+    "site.url / shareImage": "15 分享链接使用的网站地址与分享预览图。图片放入 public/images/ 后填写 /images/文件名.png。"
+  },
   "site": {
-    "title": "Kee CHEN-PORTFOLIO",
-    "statement": "PEOPLE / HR\nPRACTICE &\nLEARNING."
+    "title": "TO BE FILLED IN.PORTFOLIO.OS",
+    "description": "To be filled in · 待填写个人网站简介",
+    "statement": "BUILD\nUSEFUL THINGS.",
+    "statementChinese": "待填写",
+    "subtitle": "To be filled in",
+    "footer": "To be filled in",
+    "year": 2026,
+    "url": "https://groupie620-cyber.github.io/hr-personal-website/",
+    "shareImage": "/images/social-preview.png"
   },
   "personal": {
-    "name": "陈德基",
-    "role": "To be filled in",
+    "name": "To be filled in",
+    "englishName": "To be filled in",
     "summary": "To be filled in",
+    "role": "To be filled in",
+    "education": "To be filled in",
     "location": "To be filled in",
-    "avatar": "",
+    "hobbies": "To be filled in",
     "skills": [
-      "EATING",
-      "SLEEPING",
-      "REPEAT AFTER ALL..."
+      "To be filled in"
     ],
-    "photos": [
-      {
-        "src": "/images/photos/photo-01.jpg",
-        "alt": "To be filled in",
-        "caption": "To be filled in"
-      },
-      {
-        "src": "/images/photos/photo-02.jpg",
-        "alt": "To be filled in",
-        "caption": "To be filled in"
-      }
-    ]
+    "avatar": "",
+    "pixelAvatar": "",
+    "photos": []
   },
   "contact": {
-    "email": "maybeimkee@outlook.com",
-    "links": [
-      {
-        "label": "LinkedIn",
-        "url": ""
-      },
-      {
-        "label": "More about me",
-        "url": ""
-      }
-    ],
+    "email": "",
+    "phone": "",
+    "github": "https://github.com/groupie620-cyber",
+    "links": [],
     "attachment": {
-      "label": "Download résumé",
+      "label": "下载简历",
       "path": ""
     }
   },
   "sections": [
     {
-      "id": "cases",
-      "name": "Recruiting Case Studies",
-      "style": "gold",
-      "cardTitle": "RECRUITING\nCASE STUDIES",
-      "cardSubtitle": "招聘案例与实践",
-      "position": {
-        "x": 0.16913319238900634,
-        "y": 0.11818181818181818
-      },
-      "previewRows": []
-    },
-    {
-      "id": "toolbox",
-      "name": "Recruiting Toolbox",
-      "style": "pouch",
-      "cardTitle": "RECRUITING TOOLBOX",
-      "cardSubtitle": "招聘工具与实用模板",
-      "position": {
-        "x": 0.3308668076109937,
-        "y": 0.11818181818181818
-      },
-      "previewRows": [
-        "需求梳理",
-        "面试记录",
-        "招聘复盘",
-        "实用模板"
-      ]
-    },
-    {
       "id": "about",
-      "name": "EXPERIENCE",
-      "style": "identity",
-      "cardTitle": "陈德基",
-      "cardSubtitle": "个人介绍",
-      "position": {
-        "x": 0.5909090909090909,
-        "y": 0.11818181818181818
-      },
-      "previewRows": [],
-      "detailLabel": "PROFILE & EDUCATION"
+      "name": "ABOUT",
+      "title": "关于 / ABOUT",
+      "intro": "To be filled in",
+      "icon": "about.svg"
     },
     {
-      "id": "notes",
-      "name": "Industry Learning Notes",
-      "style": "round",
-      "cardTitle": "INDUSTRY\nLEARNING NOTES",
-      "cardSubtitle": "行业学习笔记",
-      "position": {
-        "x": 0.16173361522198731,
-        "y": 0.5181818181818182
-      },
-      "previewRows": [
-        "LEARNING",
-        "REFLECTION",
-        "REVIEW"
-      ]
+      "id": "skills",
+      "name": "SKILLS",
+      "title": "能力 / TOOLKIT",
+      "intro": "To be filled in",
+      "icon": "skills.svg"
+    },
+    {
+      "id": "experience",
+      "name": "EXPERIENCE",
+      "title": "经历 / EXPERIENCE",
+      "intro": "To be filled in",
+      "icon": "experience.svg"
+    },
+    {
+      "id": "projects",
+      "name": "PROJECTS",
+      "title": "项目 / PROJECTS",
+      "intro": "To be filled in",
+      "icon": "projects.svg"
+    },
+    {
+      "id": "artifacts",
+      "name": "ARTIFACTS",
+      "title": "作品 / ARTIFACTS",
+      "intro": "To be filled in",
+      "icon": "artifacts.svg"
+    },
+    {
+      "id": "play",
+      "name": "PLAY",
+      "title": "互动 / PLAY",
+      "intro": "To be filled in",
+      "icon": "play.svg"
+    },
+    {
+      "id": "academic",
+      "name": "ACADEMIC",
+      "title": "学术 / ACADEMIC",
+      "intro": "To be filled in",
+      "icon": "academic.svg"
+    },
+    {
+      "id": "awards",
+      "name": "AWARDS",
+      "title": "奖项 / AWARDS",
+      "intro": "To be filled in",
+      "icon": "awards.svg"
+    },
+    {
+      "id": "contact",
+      "name": "CONTACT",
+      "title": "联系 / CONTACT",
+      "intro": "To be filled in",
+      "icon": "contact.svg"
     },
     {
       "id": "movies",
-      "name": "Movie Shelf",
-      "style": "airmail",
-      "cardTitle": "MOVIE SHELF",
-      "cardSubtitle": "Et le cinéma, c’est vingt-quatre fois la vérité par seconde.",
-      "position": {
-        "x": 0.5137420718816068,
-        "y": 0.5981818181818181
-      },
-      "previewRows": [],
-      "detailLabel": "MOVIE SHELF"
-    },
-    {
-      "id": "guide",
-      "name": "Candidate Guide",
-      "style": "note",
-      "cardTitle": "Candidate\nGuide",
-      "cardSubtitle": "候选人指南",
-      "position": {
-        "x": 0.6913319238900634,
-        "y": 0.5981818181818181
-      },
-      "previewRows": []
+      "name": "MOVIES",
+      "title": "电影 / MOVIE SHELF",
+      "intro": "Et le cinéma, c’est vingt-quatre fois la vérité par seconde.",
+      "icon": "movies.svg"
     }
-  ]
+  ],
+  "footprints": {
+    "bounds": {
+      "west": 92,
+      "east": 150,
+      "south": -4,
+      "north": 54
+    },
+    "places": []
+  }
 }

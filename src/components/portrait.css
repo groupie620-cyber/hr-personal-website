@@ -1,0 +1,24 @@
+.portrait-window .portrait-bar-end{display:flex;align-items:center;gap:10px;min-width:0}
+.portrait-window .portrait-gallery{padding:3px 7px;border:2px solid var(--ink,#080808);background:var(--yellow,#ffca05);color:var(--ink,#080808);font:700 11px/1.2 "Courier New",monospace;white-space:nowrap;min-height:28px}
+.portrait-window .portrait-gallery:hover{background:var(--paper,#fff4bd)}
+.portrait-window .portrait-stage{touch-action:none;outline-offset:-7px}
+.portrait-window .scene-copy strong{white-space:pre-line}
+.portrait-window .portrait-placeholder-label{position:absolute;z-index:7;right:12px;top:15px;background:#08278dc9;color:var(--paper,#fff4bd);border-left:3px solid var(--yellow,#ffca05);padding:4px 7px;font-size:11px;font-weight:700;pointer-events:none}
+.portrait-window .portrait-loading{position:absolute;inset:45% 0 auto;z-index:8;color:var(--paper,#fff4bd);text-align:center;font:700 14px/1.3 "Courier New",monospace;pointer-events:none}
+.portrait-window .portrait-tools{position:absolute;z-index:8;bottom:47px;right:10px;display:flex;gap:4px}
+.portrait-window .portrait-tools button{min-width:32px;min-height:28px;padding:4px 7px;border:2px solid var(--ink,#080808);background:var(--blue,#1046e8);color:var(--paper,#fff4bd);font:700 10px/1.2 "Courier New",monospace}
+.portrait-window .portrait-tools button:hover{background:var(--yellow,#ffca05);color:var(--ink,#080808)}
+.site-pixel-cursor{position:fixed;top:0;left:0;z-index:2147483647;width:44px!important;height:44px!important;max-width:none!important;pointer-events:none!important;border:0!important;object-fit:contain;image-rendering:pixelated;will-change:transform}
+.site-pixel-cursor[hidden]{display:none!important}
+html.pixel-cursor-ready,html.pixel-cursor-ready body,html.pixel-cursor-ready body *{cursor:none!important}
+@media(max-width:900px){
+  .portrait-window .portrait-gallery{min-height:34px;padding:4px 6px;font-size:10px}
+  .portrait-window .portrait-bar-end{gap:5px}
+  .portrait-window .portrait-tools{bottom:48px;right:7px}
+  .portrait-window .portrait-tools button{min-height:44px;min-width:44px;font-size:10px}
+  .portrait-window .portrait-placeholder-label{top:52px;right:8px;font-size:10px;padding:3px 5px}
+}
+@media(pointer:coarse),(prefers-reduced-motion:reduce){
+  html.pixel-cursor-ready,html.pixel-cursor-ready body,html.pixel-cursor-ready body *{cursor:auto!important}
+  .site-pixel-cursor{display:none!important}
+}

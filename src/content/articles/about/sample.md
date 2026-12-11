@@ -1,24 +1,25 @@
 ---
-title: 个人履历：中南财经政法大学
+title: 个人介绍示例
 sample: true
+published: true
 order: 1
-tag: Profile & education
-date:2004-05-29
+tag: 介绍
+summary: Sample content, to be replaced · 示例内容，待替换
+date:
+image:
 attachment:
-attachmentLabel: Download attachment
+attachmentLabel: 下载附件
+source:
 ---
-> **Sample content, to be replaced**
-> 以下仅为待填写的履历结构，不描述真实学校、公司、经历或成果。
 
-## 教育背景
+**Sample content, to be replaced · 示例内容，待替换**
 
-- 教育背景：2023.09-2027.06|中南财经政法大学 劳动关系 
-- 课程与学习记录：国际劳动法、组织与绩效管理
+这是一段用于确认版式的介绍占位内容。请替换为你自己的介绍。
 
-## 专业经历
+## 简介
 
-- To be filled in
+To be filled in
 
-## 能力与实践
+## 学习与兴趣
 
-- To be filled in
+To be filled in

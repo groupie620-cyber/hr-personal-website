@@ -1,36 +1,31 @@
 ---
-title: A place for ideas worth keeping
+title: 学习笔记示例
 sample: true
+published: true
 order: 1
-tag: Learning note
+tag: LEARNING NOTES
+summary: Sample content, to be replaced · 示例内容，待替换
 date:
+image:
 attachment:
-attachmentLabel: Download attachment
+attachmentLabel: 下载附件
+source:
 ---
 
-> **Sample content, to be replaced**
-> 这是学习笔记框架，供日后填写课程、书籍或行业观察。
+**Sample content, to be replaced · 示例内容，待替换**
 
 ## 学习主题
 
-主题：To be filled in  
-来源：To be filled in  
-日期：To be filled in
+To be filled in
 
-## 三个重点
+## 来源与参考资料
 
-1. To be filled in
-2. To be filled in
-3. To be filled in
+To be filled in
+
+## 重点记录
+
+- To be filled in
 
 ## 待研究的问题
-
-To be filled in
-
-## 与实践的联系
-
-To be filled in
-
-## 参考资料
 
 To be filled in

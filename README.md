@@ -1,121 +1,62 @@
-# 陈德基-PORTFOLIO 个人作品网站
+# Portfolio OS · 个人网站框架
 
-React + Vite + CSS 静态网站。参考洞洞板和吊牌风格，包含六个栏目、可拖动卡片、孔位吸附、可滚动详情弹窗、前后导航、邮箱复制、外链和未来附件入口。
+React + Vite + CSS 静态网站，参考 [holalilyliu 的作品集](https://holalilyliu-portfolio.pages.dev/) 的复古桌面呈现：蓝色系统界面、奶油色窗口、黄色硬阴影、像素图标、错落 launcher 和 FOOTPRINTS 摄影地图。
 
-本仓库的代码和占位文章直接在 GitHub 网页创建，不包含工作电脑上的原文件或其他项目资料。个人信息全部为 **To be filled in**；HR 栏目使用 **Sample content, to be replaced** 示例，Movie Shelf 已录入用户提供的电影清单。
+这是通用个人作品集框架。个人资料保留为 **To be filled in**；每个栏目有明确标记的 **Sample content, to be replaced · 示例内容，待替换**。已有 18 部电影保留，《你的婚礼》不在列表中。
 
-## 修改个人信息
+参考站作者的个人信息、真人照片和作品不会成为你的内容。图标与占位人像由可编辑 SVG 代码绘制，PNG 在 GitHub 云端生成。首次构建仅由 GitHub Actions 从你已有的公开网站恢复原有电影海报；不下载参考站、TMDB 或任意外站海报。覆盖范围与差异见 [还原范围](docs/还原范围.md)。
 
-1. 在 GitHub 打开 src/content/site.json，点击铅笔 Edit this file。
-2. 修改 personal.name、role、summary、location 和 skills 的文字。
-3. 邮箱在 contact.email；额外联系链接在 contact.links，使用完整 https:// 地址。
-4. 头像路径为 personal.avatar，例如 /images/avatar.jpg。
-5. 网站名称在 site.title；左栏大字在 site.statement，其中 \n 表示换行。
-6. 栏目完整名称在 sections.name；卡片标题在 cardTitle，小标题在 cardSubtitle，示例标签在 previewRows。保留 id、style、position 以保持目录和布局。
-7. 点击 Commit changes 保存。JSON 使用英文双引号，字段之间保留逗号，最后一项后面不加逗号。
+发布使用云端文本编辑方式：只创建本次生成的源码、配置、Markdown 和 SVG 文本，不从公司电脑上传图片、截图、附件或其他文件。云端生成图片并保存到仓库，后续文字修改直接复用。
 
-## 新增 Markdown 文章
+## 你以后主要修改这些文件
 
-栏目目录：
-
-| 栏目 | 目录 |
+| 想做什么 | 修改哪里 |
 | --- | --- |
-| 关于我 | src/content/articles/about/ |
-| 招聘案例 | src/content/articles/cases/ |
-| 招聘工具 | src/content/articles/toolbox/ |
-| 学习笔记 | src/content/articles/notes/ |
-| 候选人指南 | src/content/articles/guide/ |
-| Movie Shelf | src/content/articles/movies/ |
+| 改名字、介绍、联系方式和首页文字 | `src/content/site.json` |
+| 新增文章、项目或电影 | `src/content/articles/对应栏目/新文件.md` |
+| 在允许使用的个人设备添加头像、照片和海报 | `public/images/` |
+| 在允许使用的个人设备添加 PDF 和其他附件 | `public/attachments/` |
+| 复制现成模板 | `templates/` |
 
-进入目录，选择 Add file → Create new file，使用英文文件名，结尾 .md。一篇文章一个文件，直接放在栏目文件夹里。
+从 [中文修改指南](docs/修改指南.md) 开始，按照 GitHub 网页上的铅笔按钮、**Add file** 和 **Commit changes** 操作即可，不需要编程。配置顶部 `_notes` 有编号备注；[字段位置对照](docs/字段位置对照.md) 和 [编号示意图](public/images/guide-field-map.png) 告诉你每项修改最终出现在什么画面。
 
-复制现有 sample.md 的开头元信息和正文后修改：title 为标题，sample: false 表示正式内容，order 数字越小越靠前，tag 是类型，date 可留空或使用 YYYY-MM-DD，attachment 可留空。
+新增 Markdown 文件会自动进入对应栏目。`order` 控制顺序；`published: false` 暂时隐藏网页内容；`sample: false` 去掉示例标记。公开仓库中的文件与历史仍可被读取，网页隐藏不等于保密。
 
-元信息前后两行 --- 必须保留，每行一个 键: 值，不支持嵌套 YAML。正文使用 Markdown：## 标题、**加粗**、- 列表、[链接](https://example.com)。段落之间留空行。
+## 栏目与交互
 
-提交后，部署自动重新构建；对应卡片文章数量和详情文章列表自动更新，无需修改页面代码。正式内容准备好后，把 sample 改为 false 并替换正文中的示例说明。
+首页保留 ABOUT、SKILLS、EXPERIENCE、PROJECTS、ARTIFACTS、PLAY、ACADEMIC、AWARDS、CONTACT，并加入 MOVIES。顶部提供文件柜、个人资料、项目和联系菜单；摄影地图保留顶部摄像机和底部 FOOTPRINTS 两个入口。
 
-## 图片和附件
+栏目使用同一种系统弹窗，支持长内容滚动、关闭、Escape、返回和可分享链接。MOVIES 提供不循环的轮播、全部海报和单片详情；详情只保留海报、片名、年份、导演、地区和类型。ABOUT 的头像可以打开个人相册。FOOTPRINTS 收录 Markdown 地点、照片和随笔。
 
-图片集中放在 public/images/，引用路径不写 public：![图片说明](/images/example.jpg)。空头像或缺失图片会自动显示占位。
+原站桌面图标的错落来自固定布局，并不能拖动。新框架沿用这种行为，不引入旧洞洞板的挂钩、拖拽或复位按钮。桌面采用错落布局，窄屏采用可读的排列；从内页返回统一进入同一个首页。
 
-附件集中放在 public/attachments/。文章元信息可填写 attachment: /attachments/example.pdf 与 attachmentLabel: 下载附件；正文也可写 [下载附件](/attachments/example.pdf)。
+File 文件柜还提供学习笔记、工具收藏、灵感记录和阅读清单入口，内容分别放在 `articles/notes`、`tools`、`ideas`、`reading`。这些入口使用统一系统窗口，不增加首页 launcher 图标。
 
-简历下载在 contact.attachment.path 与 label 中设置。额外联系链接和简历入口放在 About Me 详情里。文件未提供时显示灰色 SOON。
+## 本地预览与检查
 
-如果需要上传个人图片或附件，请在允许上传个人资料的设备上，通过 GitHub 的 Add file → Upload files 处理。
+需要 Node.js 22.13 或更新版本：
 
-## 03 头像与个人照片集
-
-在 GitHub 网页编辑 src/content/site.json：personal.avatar 是头像路径；personal.photos 是额外照片列表，每项有 src（图片路径）、alt（图片说明）、caption（照片备注）。例如：
-
-```json
-"avatar": "/images/photos/avatar.jpg",
-"photos": [
-  { "src": "/images/photos/photo-01.jpg", "alt": "To be filled in", "caption": "To be filled in" },
-  { "src": "/images/photos/photo-02.jpg", "alt": "To be filled in", "caption": "To be filled in" }
-]
+```bash
+corepack enable
+pnpm install --frozen-lockfile
+pnpm run dev
 ```
 
-在允许上传个人资料的设备上，将照片通过 GitHub 的 Add file → Upload files 放到 public/images/photos/，再修改对应路径并 Commit changes。点击 03 详情内的头像会展开照片集，点击缩略图查看大图；上一张 / 下一张到两端停止。没有图片时显示占位图。
+开发预览默认地址：http://localhost:5174/ 。生产检查及预览：
 
-03 的履历文字在 src/content/articles/about/sample.md。使用 `## 教育背景`、`## 专业经历` 等二级标题，页面会自动将各部分排成参考网站的白色信息卡。真实内容填写后，把 sample 改为 false，并移除正文中的示例说明。
-
-## 05 Movie Shelf：电影片单与详情
-
-05 同时保留立体轮播和全部电影网格。点击轮播中的海报或网格中的任意电影，会在当前弹窗内展开详情；返回后保留原来的轮播位置和滚动位置。前后按钮、左右方向键与手机横向滑动都在两端停止，不自动播放或循环。详情只显示海报、片名、导演、年份、地区与类型，不显示已看标签、主演、片长、评分或个人评价。
-
-
-一部电影对应 src/content/articles/movies/ 中一个 Markdown 文件。可直接复制 [独立电影模板](docs/movie-template.md)，docs 中的模板不会出现在片单。进入 movies 目录，点击 Add file → Create new file，使用英文文件名，如 film-01.md。元信息示例：
-
-```markdown
----
-title: To be filled in
-sample: false
-order: 19
-tag: Movie
-date:
-poster: /images/movies/film-01.webp
-posterSource:
-year: To be filled in
-director: To be filled in
-genre: 剧情 / 动画
-country: To be filled in
-source:
-attachment:
-attachmentLabel: Download attachment
----
-<!-- 此文件只保存电影客观资料。 -->
+```bash
+pnpm run check
+pnpm run preview
 ```
 
-修改 title（片名）、year（年份）、director（导演）、country（地区）和 genre（类型，多项用 / 分隔）。order 越小越靠前。提交后列表和详情自动更新，无需修改页面代码。
+`check` 会执行内容解析回归检查、准备图片、导出 PNG、检查内容格式和地点坐标，再生成 `dist/`。本地缺失原海报时不会下载，自动恢复仅允许在自己的 GitHub Actions 云端运行。页面路径使用 hash，适合 GitHub Pages 和 Netlify；刷新或直接分享详情不需要服务器重写规则。
 
-海报集中使用 /images/movies/ 路径。目前的清晰海报由云端构建时从 posterSource 下载、压缩为 500 像素宽的 WebP，并发布为本站静态图片，访客无需连接外站图片服务器。source 是单片详情中的电影资料链接。
+## 自动部署
 
-替换或新增自己的海报时，在允许上传图片的设备上，将文件通过 GitHub 的 Add file → Upload files 放到 public/images/movies/，再填写 poster 路径，posterSource 留空。可使用 JPG、PNG 或 WebP；文件名和路径必须一致。若使用远程 posterSource 自动获取海报，则 poster 需要使用 /images/movies/英文文件名.webp，来源图片至少 500 像素宽。已上传的本地海报优先使用，不会被构建脚本覆盖。
+仓库：https://github.com/groupie620-cyber/hr-personal-website 。正式网站地址：https://groupie620-cyber.github.io/hr-personal-website/ 。线上版本以 GitHub Actions 最新成功发布的提交为准；本地预览与线上版本可能不同。
 
-## GitHub Pages 自动发布（当前在线版本）
+GitHub 仓库 **Settings → Pages → Source** 选择 **GitHub Actions**。提交 `main` 后，工作流准备云端图片、检查并构建网站，将指定图片目录写回仓库，成功后发布 `dist/`；构建使用 `/hr-personal-website/` 路径。可以在 **Actions** 查看结果。后续已存在的海报不重新下载。
 
-在线地址：https://groupie620-cyber.github.io/hr-personal-website/
+首次 GitHub 云端构建成功并将图片保存进仓库后，再启用 Netlify。Netlify 中选择 **Import an existing project → GitHub → 本仓库**，选择 `main`，构建命令 `npm run check`，发布目录 `dist`，Node.js 22。`netlify.toml` 已提供配置。登录与授权只在你的 GitHub、Netlify 官网完成，不需要把密码或令牌交给我。
 
-仓库 Settings → Pages 的 Source 已设为 GitHub Actions。网页编辑后点击 Commit changes，Actions 中的 Publish website to GitHub Pages 会自动检查内容、生成清晰海报、构建并发布。工作流只发布这个网站，不会读取工作电脑文件；多个连续提交会自动取消过时构建。公开仓库使用免费的 GitHub Pages 托管。
-
-日常仍可按上面的 GitHub 网页步骤修改内容。需要一次修改多个文件时，可使用 GitHub 的 github.dev 网页编辑器统一提交，避免重复构建。
-
-## Netlify 自动部署（兼容保留）
-
-Netlify 当前免费部署额度已耗尽，最新版暂由 GitHub Pages 提供。代码仍兼容 Netlify；额度恢复后可按以下设置发布。使用自己的 GitHub 与 Netlify 账号。Netlify 选择 Import an existing project → GitHub → 本仓库，部署分支 main，Base directory 留空。构建命令 npm run check，发布目录 dist，Node.js 22；netlify.toml 已配置。
-
-连接成功后，GitHub 的每次提交会自动触发 Netlify 构建。可在 Deploys 查看日志。内容检查或构建失败时，上一份成功版本继续提供访问。
-
-## 交互
-
-电脑上可拖动卡片任意位置；手机和平板请用手指拖动卡片顶部的金属挂钩（至少 44px 触控区域），在卡片正文上滑动仍可滚动页面。点击卡片打开详情，顶部“复位”可恢复默认布局。
-
-挂钩可使用洞洞板上所有可见孔位，包括最外侧一列、第一排和最后一排。卡片主体允许自然悬出板边，挂钩始终限制在板上；松手后按拖动速度产生短暂惯性，减速后吸附最近孔位。拖动结束不会误开详情，取消触摸时会直接归位；开启系统“减少动态效果”后关闭惯性和吸附动画。初次显示、刷新、复位和窗口尺寸变化后会重新对齐孔位。
-
-弹窗可以关闭、点外部关闭或按 Escape 关闭；上一项 / 下一项和左右方向键按文章顺序循环。长内容在中间区域滚动，关闭和导航保持可见。手机为个人介绍在上、卡片纵向排列，平板为双列。
-
-## 可选本地开发
-
-在允许开发的个人环境安装 Node.js 22.13 或更高版本，运行 npm install、npm run dev。生产构建运行 npm run check，构建预览运行 npm run preview。
+日常内容更新与回退步骤见 [修改指南的发布说明](docs/修改指南.md)。公司电脑不执行文件上传或 git push；需要添加新照片或附件时，另在你允许使用的个人设备操作。

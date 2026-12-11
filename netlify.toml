@@ -3,6 +3,7 @@
   publish = "dist"
 [build.environment]
   NODE_VERSION = "22"
+  PNPM_VERSION = "11.25.0"
 [[headers]]
   for = "/*"
   [headers.values]
